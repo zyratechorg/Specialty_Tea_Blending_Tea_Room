@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiences & Collections | Specialty Tea Blending & Tea Room</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;540;580&family=Jost:wght@400;450;500;520&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css?v=4">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="stylesheet" href="css/rtl.css">
+    <link rel="icon" type="image/svg+xml" href="images/brand_logo.svg">
+</head>
+<body>
+    
+<nav class="navbar">
+    <div class="nav-left">
+        <a href="index.html" class="brand-logo"><i class="fa-solid fa-mug-saucer"></i>Elysia</a>
+    </div>
+    
+    <button id="mobile-menu-btn" class="mobile-menu-btn" title="Open Menu"><i class="fas fa-bars"></i></button>
+    <div id="mobile-menu-overlay" class="mobile-menu-overlay"></div>
+    
+    <div class="nav-wrapper" id="nav-wrapper">
+        <div class="nav-menu-header">
+            <span class="brand-logo"><i class="fa-solid fa-mug-saucer"></i>Elysia</span>
+            <button id="mobile-menu-close" class="mobile-menu-close" title="Close Menu"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="nav-center">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="home-2.html" class="nav-link">Home 2</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="services.html" class="nav-link">Services</a>
+            <a href="experiences.html" class="nav-link">Experiences</a>
+            <a href="subscriptions.html" class="nav-link">Subscriptions</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+        </div>
+        <div class="nav-right">
+            <div style="display: flex; gap: 1.5rem; align-items: center;">
+                <button id="rtl-toggle" class="btn btn-secondary btn-icon" title="Toggle RTL"><i class="fas fa-right-left"></i></button>
+                <button id="dark-mode-toggle" class="btn btn-secondary btn-icon" title="Toggle Theme"><i class="fas fa-moon"></i></button>
+            </div>
+            <div style="display: flex; gap: 1rem; align-items: center;">
+                <a href="shop.html" class="btn btn-secondary">Shop</a>
+                <a href="login.html" class="btn btn-primary">Login</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+    <main class="">
+        
+        <section style="padding: 8rem 2rem 4rem; text-align: center; background-color: var(--secondary-bg);">
+            <h1 class="anim-sensory">Experiences & Collections</h1>
+            <p style="max-width: 600px; margin: 1rem auto 0; font-size: 1.125rem;">Immerse yourself in our signature lounge experiences and exclusive botanical collections.</p>
+        </section>
+        
+        <!-- Section 1: Tasting Experiences & Tasting Notes (Image Left) -->
+        <section class="sensory-element" style="padding: 6rem 2rem; background-color: var(--primary-bg);">
+            <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; align-items: center;">
+                <div>
+                    <img src="images/signature_tasting_exp.png" alt="Guided Tastings" style="width: 100%; border-radius: 12px; box-shadow: 0 30px 60px rgba(0,0,0,0.1);">
+                </div>
+                <div class="text-center-mobile">
+                    <span class="subheading" style="color: var(--aged-tea-leaf);">The Tea Room</span>
+                    <h2 style="margin: 1rem 0 1.5rem;">Signature Tastings</h2>
+                    <p style="margin-bottom: 1.5rem;">Join us in the lounge for a guided exploration of our rarest single-origin and blended teas. Our sommeliers provide detailed tasting notes, exploring the complex aromatics of each infusion—from bright floral highs to deep, roasted earth notes.</p>
+                    <p style="margin-bottom: 2rem;">Discover the exact brewing parameters—temperature, measure, and steep time—used by our experts to extract perfection from every leaf.</p>
+                    <a href="services.html" class="btn btn-primary">Book a Tasting</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Blending Workshops (Image Right) -->
+        <section class="sensory-element" style="padding: 6rem 2rem; background-color: var(--card-bg);">
+            <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; align-items: center;">
+                <div class="text-center-mobile">
+                    <span class="subheading" style="color: var(--saffron-infusion);">Masterclasses</span>
+                    <h2 style="margin: 1rem 0 1.5rem;">Bespoke Blending Workshops</h2>
+                    <p style="margin-bottom: 1.5rem;">Step behind the bar and learn the alchemy of specialty tea blending. Working alongside our master craftsmen, you will learn to balance base teas with exotic spices and rare botanicals to create your own signature profile.</p>
+                    <p style="margin-bottom: 2rem;">Take home your personalized creation in an engraved Elysia tin, along with custom brewing instructions tailored specifically to your blend.</p>
+                    <a href="services.html" class="btn btn-secondary">Reserve a Workshop</a>
+                </div>
+                <div>
+                    <img src="images/tea_blending_exp.png" alt="Blending Workshops" style="width: 100%; border-radius: 12px; box-shadow: 0 30px 60px rgba(0,0,0,0.1);">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Tea Meditations (Image Left) -->
+        <section class="sensory-element" style="padding: 6rem 2rem; background-color: var(--primary-bg);">
+            <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; align-items: center;">
+                <div>
+                    <img src="images/tea_meditation_exp.png" alt="Mindful Tea Meditations" style="width: 100%; border-radius: 12px; box-shadow: 0 30px 60px rgba(0,0,0,0.1);">
+                </div>
+                <div class="text-center-mobile">
+                    <span class="subheading" style="color: var(--aged-tea-leaf);">Sanctuary</span>
+                    <h2 style="margin: 1rem 0 1.5rem;">Mindful Tea Meditations</h2>
+                    <p style="margin-bottom: 1.5rem;">A holistic sensory experience combining guided breathwork with the rhythmic pouring and steeping of our most grounding botanical blends.</p>
+                    <p style="margin-bottom: 2rem;">Find your center in our acoustically isolated private spaces, where the outside world fades away, leaving only the delicate aromas and the warmth of the cup in your hands.</p>
+                    <a href="services.html" class="btn btn-primary">View Schedule</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Seasonal Collections & Subscriptions (Image Right) -->
+        <section class="sensory-element" style="padding: 6rem 2rem; background-color: var(--card-bg);">
+            <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; align-items: center;">
+                <div class="text-center-mobile">
+                    <span class="subheading" style="color: var(--matcha-mist);">Shop & Subscribe</span>
+                    <h2 style="margin: 1rem 0 1.5rem;">Seasonal Collections</h2>
+                    <p style="margin-bottom: 1.5rem;">Bring the Elysia experience home. Our online boutique features limited-run seasonal blends and exclusive single-origin harvests directly from our artisan partners.</p>
+                    <p style="margin-bottom: 2rem;">For the ultimate enthusiast, join <strong>The Elysia Club</strong>. Our luxury subscription service delivers curated botanical blends, VIP lounge access, and complimentary tasting hardware straight to your door each month.</p>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="shop.html" class="btn btn-secondary">Shop Collections</a>
+                        <a href="subscriptions.html" class="btn btn-primary">Join The Club</a>
+                    </div>
+                </div>
+                <div>
+                    <img src="images/tea_subscription_exp.png" alt="Seasonal Collections" style="width: 100%; border-radius: 12px; box-shadow: 0 30px 60px rgba(0,0,0,0.1);">
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-grid">
+            <div>
+                <div style="margin-bottom: 1rem;"><a href="index.html" class="brand-logo"><i class="fa-solid fa-mug-saucer"></i>Elysia</a></div>
+                <p class="footer-desc">Experience the epitome of serenity. A premium luxury tea room and specialty blending sanctuary designed for mindful relaxation and unforgettable sensory moments.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="pricing.html">Pricing & Packages</a></li>
+                    <li><a href="about.html">About Us Detail</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="shop.html">Gift Cards</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-heading">Contact Info</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Specialty Tea Lane, Botanical City, BC 90210</li>
+                    <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                    <li><i class="fas fa-envelope"></i> hello@elysia-tea.com</li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4 class="footer-heading">Newsletter</h4>
+                <p>Subscribe for exclusive offers and tea tasting tips.</p>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Email address">
+                    <button type="button" class="btn btn-primary" style="width: 100%;">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>&copy; 2026 Elysia Specialty Tea. All rights reserved.</div>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<button id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+
